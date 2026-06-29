@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+env/
+venv/
+backend/env/
+
+# Database
+*.sqlite3
+
+# Logs
+logs/
+
+# Celery
+celerybeat-schedule
+celerybeat-schedule.*
+
+# Environment files
+.env
+
+# Node
+node_modules/
+.next/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+project_dump.txt
+
+backend/celerybeat-schedule
